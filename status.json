@@ -1,17 +1,11 @@
 {
-    "generated":  "2026-12-31T08:30:21",
+    "generated":  "2026-12-31T09:00:17",
     "host":  "LAPTOP-A2QVR4MI",
-    "freeMB":  598,
+    "freeMB":  810,
     "blockers":  [
                      "Local model stalls interactive turns on 2 cores - last resort only, not a chat path"
                  ],
     "jobs":  [
-                 {
-                     "name":  "Proactive check (main)",
-                     "id":  "7518949a-6c72-47eb-bb9a-6778c9e3825a",
-                     "schedule":  "every 30m",
-                     "enabled":  true
-                 },
                  {
                      "name":  "dad-status",
                      "id":  "793c105f-7a2d-4083-8668-c5ba934ef0c1",
@@ -22,6 +16,12 @@
                      "name":  "PR verdict watch",
                      "id":  "c62a6021-64c8-4a5d-8b52-7570a53d1e66",
                      "schedule":  "every 15m",
+                     "enabled":  true
+                 },
+                 {
+                     "name":  "Proactive check (main)",
+                     "id":  "7518949a-6c72-47eb-bb9a-6778c9e3825a",
+                     "schedule":  "every 30m",
                      "enabled":  true
                  },
                  {
