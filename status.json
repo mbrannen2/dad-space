@@ -1,7 +1,7 @@
 {
-    "generated":  "2026-12-30T19:00:12",
+    "generated":  "2026-12-30T19:30:12",
     "host":  "LAPTOP-A2QVR4MI",
-    "freeMB":  649,
+    "freeMB":  630,
     "blockers":  [
                      {
                          "value":  "Venice balance empty - top up at venice.ai/settings/api",
