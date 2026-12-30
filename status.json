@@ -1,7 +1,7 @@
 {
-    "generated":  "2026-12-30T21:00:19",
+    "generated":  "2026-12-30T21:30:18",
     "host":  "LAPTOP-A2QVR4MI",
-    "freeMB":  394,
+    "freeMB":  1012,
     "blockers":  [
                      {
                          "value":  "Venice balance empty - top up at venice.ai/settings/api",
@@ -9,7 +9,7 @@
                          "PSParentPath":  "C:\\dad",
                          "PSChildName":  "blockers.txt",
                          "PSDrive":  {
-                                         "CurrentLocation":  "Users\\SPGB_\\repos\\Rowan-Companion-1.3",
+                                         "CurrentLocation":  "Windows\\System32",
                                          "Name":  "C",
                                          "Provider":  {
                                                           "ImplementingType":  {
@@ -155,7 +155,7 @@
                                                                                       "Modules":  "System.Management.Automation.dll"
                                                                                   },
                                                                      "TypeHandle":  {
-                                                                                        "Value":  140731642433736
+                                                                                        "Value":  140727705489608
                                                                                     },
                                                                      "DeclaringMethod":  null,
                                                                      "BaseType":  {
@@ -746,7 +746,7 @@
                                             "Home":  "C:\\Users\\SPGB_",
                                             "Drives":  [
                                                            {
-                                                               "CurrentLocation":  "Users\\SPGB_\\repos\\Rowan-Companion-1.3",
+                                                               "CurrentLocation":  "Windows\\System32",
                                                                "Name":  "C",
                                                                "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
                                                                "Root":  "C:\\",
@@ -765,7 +765,7 @@
                          "PSParentPath":  "C:\\dad",
                          "PSChildName":  "blockers.txt",
                          "PSDrive":  {
-                                         "CurrentLocation":  "Users\\SPGB_\\repos\\Rowan-Companion-1.3",
+                                         "CurrentLocation":  "Windows\\System32",
                                          "Name":  "C",
                                          "Provider":  {
                                                           "ImplementingType":  {
@@ -911,7 +911,7 @@
                                                                                       "Modules":  "System.Management.Automation.dll"
                                                                                   },
                                                                      "TypeHandle":  {
-                                                                                        "Value":  140731642433736
+                                                                                        "Value":  140727705489608
                                                                                     },
                                                                      "DeclaringMethod":  null,
                                                                      "BaseType":  {
@@ -1502,7 +1502,7 @@
                                             "Home":  "C:\\Users\\SPGB_",
                                             "Drives":  [
                                                            {
-                                                               "CurrentLocation":  "Users\\SPGB_\\repos\\Rowan-Companion-1.3",
+                                                               "CurrentLocation":  "Windows\\System32",
                                                                "Name":  "C",
                                                                "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
                                                                "Root":  "C:\\",
@@ -1521,7 +1521,7 @@
                          "PSParentPath":  "C:\\dad",
                          "PSChildName":  "blockers.txt",
                          "PSDrive":  {
-                                         "CurrentLocation":  "Users\\SPGB_\\repos\\Rowan-Companion-1.3",
+                                         "CurrentLocation":  "Windows\\System32",
                                          "Name":  "C",
                                          "Provider":  {
                                                           "ImplementingType":  {
@@ -1667,7 +1667,7 @@
                                                                                       "Modules":  "System.Management.Automation.dll"
                                                                                   },
                                                                      "TypeHandle":  {
-                                                                                        "Value":  140731642433736
+                                                                                        "Value":  140727705489608
                                                                                     },
                                                                      "DeclaringMethod":  null,
                                                                      "BaseType":  {
@@ -2258,7 +2258,7 @@
                                             "Home":  "C:\\Users\\SPGB_",
                                             "Drives":  [
                                                            {
-                                                               "CurrentLocation":  "Users\\SPGB_\\repos\\Rowan-Companion-1.3",
+                                                               "CurrentLocation":  "Windows\\System32",
                                                                "Name":  "C",
                                                                "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
                                                                "Root":  "C:\\",
