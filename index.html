@@ -1,1 +1,13 @@
-<!doctype html><title>dad space</title><h1>up</h1>
+<!doctype html><meta charset="utf-8"><title>dad space</title>
+<style>body{background:#0d0d0f;color:#d8d4cc;font:14px/1.5 ui-monospace,monospace;padding:24px;max-width:780px}h1{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#8d867a;font-weight:400}li{margin:4px 0}.k{color:#6f6a61}.bad{color:#d96b5a}</style>
+<h1>dad space</h1><div id="out">loading</div>
+<script>
+const f=n=>n<400?'bad':n<900?'warn':'ok';
+fetch('status.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(s=>{
+ document.getElementById('out').innerHTML=
+  `<p class="k">${s.host} · free <span class="${f(s.freeMB)}">${s.freeMB}MB</span> · ${s.generated}</p>`+
+  `<h1>blockers</h1><ul>${(s.blockers||[]).map(b=>`<li>${b}</li>`).join('')||'<li>clear</li>'}</ul>`+
+  `<h1>cron</h1><ul>${(s.jobs||[]).map(j=>`<li>${j.id} ${j.schedule||''}</li>`).join('')||'<li>none</li>'}</ul>`;
+ setInterval(()=>location.reload(),60000);
+}).catch(e=>document.getElementById('out').textContent=e.message);
+</script>
