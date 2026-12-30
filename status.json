@@ -1,7 +1,7 @@
 {
-    "generated":  "2026-12-30T17:37:40",
+    "generated":  "2026-12-30T17:51:37",
     "host":  "LAPTOP-A2QVR4MI",
-    "freeMB":  590,
+    "freeMB":  386,
     "blockers":  [
                      {
                          "value":  "Venice balance empty - top up at venice.ai/settings/api",
@@ -9,7 +9,7 @@
                          "PSParentPath":  "C:\\dad",
                          "PSChildName":  "blockers.txt",
                          "PSDrive":  {
-                                         "CurrentLocation":  "dad\\dad-space",
+                                         "CurrentLocation":  "Users\\SPGB_\\repos\\Rowan-Companion-1.3",
                                          "Name":  "C",
                                          "Provider":  {
                                                           "ImplementingType":  {
@@ -746,7 +746,7 @@
                                             "Home":  "C:\\Users\\SPGB_",
                                             "Drives":  [
                                                            {
-                                                               "CurrentLocation":  "dad\\dad-space",
+                                                               "CurrentLocation":  "Users\\SPGB_\\repos\\Rowan-Companion-1.3",
                                                                "Name":  "C",
                                                                "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
                                                                "Root":  "C:\\",
@@ -765,7 +765,7 @@
                          "PSParentPath":  "C:\\dad",
                          "PSChildName":  "blockers.txt",
                          "PSDrive":  {
-                                         "CurrentLocation":  "dad\\dad-space",
+                                         "CurrentLocation":  "Users\\SPGB_\\repos\\Rowan-Companion-1.3",
                                          "Name":  "C",
                                          "Provider":  {
                                                           "ImplementingType":  {
@@ -1502,7 +1502,7 @@
                                             "Home":  "C:\\Users\\SPGB_",
                                             "Drives":  [
                                                            {
-                                                               "CurrentLocation":  "dad\\dad-space",
+                                                               "CurrentLocation":  "Users\\SPGB_\\repos\\Rowan-Companion-1.3",
                                                                "Name":  "C",
                                                                "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
                                                                "Root":  "C:\\",
@@ -1521,7 +1521,7 @@
                          "PSParentPath":  "C:\\dad",
                          "PSChildName":  "blockers.txt",
                          "PSDrive":  {
-                                         "CurrentLocation":  "dad\\dad-space",
+                                         "CurrentLocation":  "Users\\SPGB_\\repos\\Rowan-Companion-1.3",
                                          "Name":  "C",
                                          "Provider":  {
                                                           "ImplementingType":  {
@@ -2258,7 +2258,7 @@
                                             "Home":  "C:\\Users\\SPGB_",
                                             "Drives":  [
                                                            {
-                                                               "CurrentLocation":  "dad\\dad-space",
+                                                               "CurrentLocation":  "Users\\SPGB_\\repos\\Rowan-Companion-1.3",
                                                                "Name":  "C",
                                                                "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
                                                                "Root":  "C:\\",
