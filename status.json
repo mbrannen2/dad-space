@@ -1,7 +1,7 @@
 {
-    "generated":  "2026-12-31T01:30:09",
+    "generated":  "2026-12-31T02:00:08",
     "host":  "LAPTOP-A2QVR4MI",
-    "freeMB":  1443,
+    "freeMB":  1433,
     "blockers":  [
                      "Local model stalls interactive turns on 2 cores - last resort only, not a chat path"
                  ],
