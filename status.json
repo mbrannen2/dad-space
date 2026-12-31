@@ -1,7 +1,7 @@
 {
-    "generated":  "2027-01-01T03:00:06",
+    "generated":  "2027-01-01T03:30:06",
     "host":  "LAPTOP-A2QVR4MI",
-    "freeMB":  622,
+    "freeMB":  660,
     "blockers":  [
                      "# blockers — rewritten 2026-12-31 23:00 from live findings",
                      "ELEVATION: UAC prompts from unattended runs auto-cancel (failed 3x tonight, consent window never appears). Do elevation only while he is at the screen.",
@@ -16,9 +16,9 @@
                  ],
     "jobs":  [
                  {
-                     "name":  "dad-backup",
-                     "id":  "47d190ac-ded5-4827-ba74-aff0ab84cd1a",
-                     "schedule":  "0 3 * * *",
+                     "name":  "Proactive check (main)",
+                     "id":  "7518949a-6c72-47eb-bb9a-6778c9e3825a",
+                     "schedule":  "every 30m",
                      "enabled":  true
                  },
                  {
@@ -31,12 +31,6 @@
                      "name":  "PR verdict watch",
                      "id":  "c62a6021-64c8-4a5d-8b52-7570a53d1e66",
                      "schedule":  "every 15m",
-                     "enabled":  true
-                 },
-                 {
-                     "name":  "Proactive check (main)",
-                     "id":  "7518949a-6c72-47eb-bb9a-6778c9e3825a",
-                     "schedule":  "every 30m",
                      "enabled":  true
                  },
                  {
@@ -55,6 +49,12 @@
                      "name":  "dad-audit",
                      "id":  "6d2513d6-af8c-4caf-bdda-58c69b6de86c",
                      "schedule":  "0 23 * * *",
+                     "enabled":  true
+                 },
+                 {
+                     "name":  "dad-backup",
+                     "id":  "47d190ac-ded5-4827-ba74-aff0ab84cd1a",
+                     "schedule":  "0 3 * * *",
                      "enabled":  true
                  }
              ]
