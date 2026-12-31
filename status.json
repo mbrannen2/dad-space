@@ -1,17 +1,20 @@
 {
-    "generated":  "2026-12-31T23:00:09",
+    "generated":  "2026-12-31T23:30:06",
     "host":  "LAPTOP-A2QVR4MI",
-    "freeMB":  759,
+    "freeMB":  807,
     "blockers":  [
-                     "Local model stalls interactive turns on 2 cores - last resort only, not a chat path"
+                     "# blockers — rewritten 2026-12-31 23:00 from live findings",
+                     "ELEVATION: UAC prompts from unattended runs auto-cancel (failed 3x tonight, consent window never appears). Do elevation only while he is at the screen.",
+                     "PIN: none exists. `dsregcmd /status` says NgcSet NO twice. Adding one needs Settings and his click; nothing to \"change\".",
+                     "PASSWORD: changed by him today, but Get-LocalUser still reports last set 2022-06-04 — cached credential never re-stamped. Login uses the new password.",
+                     "PLUGINS: registry refresh aborted mid-run 21:55 (stop needs --force and killed the script). Stale warning is gone, mechanism unproven. Re-check plugins list before trusting.",
+                     "REPO: PRs 19-24 open, stacked 19-\u003e20-\u003e21-\u003e22-\u003e23-\u003e24, none based on master. 23 reviewed pass (29/29 tests, build clean, CI green). 24 is the roadmap. Land in order.",
+                     "GH: PAT cannot read check-runs (403). Use `gh run list --branch \u003cbranch\u003e` instead.",
+                     "MEMORY: ~600MB free of 6064 (597-627 across checks). Low. Close spare tabs and apps before anything heavy.",
+                     "CRON: dad-morning and dad-evening schtasks are Disabled by design; generation is paused. dad-audit last run ok.",
+                     "GATEWAY: 5 unclean boots today (16:22, 16:38, 16:48, 18:03, 20:08). None since the 20:04 reboot."
                  ],
     "jobs":  [
-                 {
-                     "name":  "dad-audit",
-                     "id":  "6d2513d6-af8c-4caf-bdda-58c69b6de86c",
-                     "schedule":  "0 23 * * *",
-                     "enabled":  true
-                 },
                  {
                      "name":  "dad-status",
                      "id":  "793c105f-7a2d-4083-8668-c5ba934ef0c1",
@@ -46,6 +49,12 @@
                      "name":  "dad-evening",
                      "id":  "14ed1d7b-7fe2-4986-9814-1491d21f789d",
                      "schedule":  "0 21 * * *",
+                     "enabled":  true
+                 },
+                 {
+                     "name":  "dad-audit",
+                     "id":  "6d2513d6-af8c-4caf-bdda-58c69b6de86c",
+                     "schedule":  "0 23 * * *",
                      "enabled":  true
                  }
              ]
