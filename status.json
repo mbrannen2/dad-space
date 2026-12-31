@@ -1,7 +1,7 @@
 {
-    "generated":  "2027-01-01T09:30:49",
+    "generated":  "2027-01-01T10:00:21",
     "host":  "LAPTOP-A2QVR4MI",
-    "freeMB":  374,
+    "freeMB":  439,
     "blockers":  [
                      "# blockers — rewritten 2026-12-31 23:00 from live findings",
                      "ELEVATION: UAC prompts from unattended runs auto-cancel (failed 3x tonight, consent window never appears). Do elevation only while he is at the screen.",
@@ -23,15 +23,15 @@
                      "enabled":  true
                  },
                  {
-                     "name":  "PR verdict watch",
-                     "id":  "c62a6021-64c8-4a5d-8b52-7570a53d1e66",
-                     "schedule":  "every 15m",
-                     "enabled":  true
-                 },
-                 {
                      "name":  "dad-status",
                      "id":  "793c105f-7a2d-4083-8668-c5ba934ef0c1",
                      "schedule":  "*/30 * * * *",
+                     "enabled":  true
+                 },
+                 {
+                     "name":  "PR verdict watch",
+                     "id":  "c62a6021-64c8-4a5d-8b52-7570a53d1e66",
+                     "schedule":  "every 15m",
                      "enabled":  true
                  },
                  {
