@@ -1,11 +1,11 @@
 {
-    "generated":  "2027-01-01T08:30:23",
+    "generated":  "2027-01-01T09:00:25",
     "host":  "LAPTOP-A2QVR4MI",
-    "freeMB":  896,
+    "freeMB":  363,
     "blockers":  [
                      "# blockers — rewritten 2026-12-31 23:00 from live findings",
                      "ELEVATION: UAC prompts from unattended runs auto-cancel (failed 3x tonight, consent window never appears). Do elevation only while he is at the screen.",
-                     "PIN: none exists. `dsregcmd /status` says NgcSet NO twice. Adding one needs Settings and his click; nothing to \"change\".",
+                     "PIN: set and confirmed working 08:44. Hello policy enabled (PassportForWork Enabled=1, 4-digit min). WSU work join removed 08:39 because its token was dead (0x801C044F) and it blocked enrolment.",
                      "PASSWORD: changed by him today, but Get-LocalUser still reports last set 2022-06-04 — cached credential never re-stamped. Login uses the new password.",
                      "PLUGINS: registry refresh aborted mid-run 21:55 (stop needs --force and killed the script). Stale warning is gone, mechanism unproven. Re-check plugins list before trusting.",
                      "REPO: PRs 19-24 open, stacked 19-\u003e20-\u003e21-\u003e22-\u003e23-\u003e24, none based on master. 23 reviewed pass (29/29 tests, build clean, CI green). 24 is the roadmap. Land in order.",
@@ -17,6 +17,12 @@
                  ],
     "jobs":  [
                  {
+                     "name":  "Proactive check (main)",
+                     "id":  "7518949a-6c72-47eb-bb9a-6778c9e3825a",
+                     "schedule":  "every 30m",
+                     "enabled":  true
+                 },
+                 {
                      "name":  "dad-status",
                      "id":  "793c105f-7a2d-4083-8668-c5ba934ef0c1",
                      "schedule":  "*/30 * * * *",
@@ -26,12 +32,6 @@
                      "name":  "PR verdict watch",
                      "id":  "c62a6021-64c8-4a5d-8b52-7570a53d1e66",
                      "schedule":  "every 15m",
-                     "enabled":  true
-                 },
-                 {
-                     "name":  "Proactive check (main)",
-                     "id":  "7518949a-6c72-47eb-bb9a-6778c9e3825a",
-                     "schedule":  "every 30m",
                      "enabled":  true
                  },
                  {
