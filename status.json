@@ -1,11 +1,17 @@
 {
-    "generated":  "2026-12-31T20:30:07",
+    "generated":  "2026-12-31T21:00:09",
     "host":  "LAPTOP-A2QVR4MI",
-    "freeMB":  595,
+    "freeMB":  877,
     "blockers":  [
                      "Local model stalls interactive turns on 2 cores - last resort only, not a chat path"
                  ],
     "jobs":  [
+                 {
+                     "name":  "dad-evening",
+                     "id":  "14ed1d7b-7fe2-4986-9814-1491d21f789d",
+                     "schedule":  "0 21 * * *",
+                     "enabled":  true
+                 },
                  {
                      "name":  "dad-status",
                      "id":  "793c105f-7a2d-4083-8668-c5ba934ef0c1",
@@ -22,12 +28,6 @@
                      "name":  "Proactive check (main)",
                      "id":  "7518949a-6c72-47eb-bb9a-6778c9e3825a",
                      "schedule":  "every 30m",
-                     "enabled":  true
-                 },
-                 {
-                     "name":  "dad-evening",
-                     "id":  "14ed1d7b-7fe2-4986-9814-1491d21f789d",
-                     "schedule":  "0 21 * * *",
                      "enabled":  true
                  },
                  {
