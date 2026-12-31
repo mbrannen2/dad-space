@@ -1,7 +1,7 @@
 {
-    "generated":  "2027-01-01T04:30:05",
+    "generated":  "2027-01-01T05:00:05",
     "host":  "LAPTOP-A2QVR4MI",
-    "freeMB":  866,
+    "freeMB":  944,
     "blockers":  [
                      "# blockers — rewritten 2026-12-31 23:00 from live findings",
                      "ELEVATION: UAC prompts from unattended runs auto-cancel (failed 3x tonight, consent window never appears). Do elevation only while he is at the screen.",
