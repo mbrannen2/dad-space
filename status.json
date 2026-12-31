@@ -1,7 +1,7 @@
 {
-    "generated":  "2027-01-01T03:30:06",
+    "generated":  "2027-01-01T04:00:06",
     "host":  "LAPTOP-A2QVR4MI",
-    "freeMB":  660,
+    "freeMB":  657,
     "blockers":  [
                      "# blockers — rewritten 2026-12-31 23:00 from live findings",
                      "ELEVATION: UAC prompts from unattended runs auto-cancel (failed 3x tonight, consent window never appears). Do elevation only while he is at the screen.",
@@ -12,7 +12,8 @@
                      "GH: PAT cannot read check-runs (403). Use `gh run list --branch \u003cbranch\u003e` instead.",
                      "MEMORY: ~600MB free of 6064 (597-627 across checks). Low. Close spare tabs and apps before anything heavy.",
                      "CRON: dad-morning and dad-evening schtasks are Disabled by design; generation is paused. dad-audit last run ok.",
-                     "GATEWAY: 5 unclean boots today (16:22, 16:38, 16:48, 18:03, 20:08). None since the 20:04 reboot."
+                     "GATEWAY: 5 unclean boots today (16:22, 16:38, 16:48, 18:03, 20:08). None since the 20:04 reboot.",
+                     "BACKUP: backup.ps1 rewritten 03:37 (robocopy stage, excludes backups/ch/ck). Verified 43MB/24s. If the 03:00 job ever produces no dad-*.zip, run backup.ps1 by hand."
                  ],
     "jobs":  [
                  {
